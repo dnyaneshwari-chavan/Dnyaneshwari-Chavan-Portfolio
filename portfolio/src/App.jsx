@@ -64,7 +64,7 @@ export default function App() {
               <a className="btn outline" href={profile.resume} download>Download resume</a>
             </div>
           </div>
-          <div className="avatar" aria-hidden="true">DC</div>
+          <img className="avatar" src="./photo.jpg" alt="Dnyaneshwari Chavan" />
         </header>
 
         <section id="about" className="reveal">

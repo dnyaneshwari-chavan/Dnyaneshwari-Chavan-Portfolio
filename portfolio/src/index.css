@@ -107,3 +107,4 @@ h1 { background: linear-gradient(90deg, var(--text), var(--accent), #db2777, var
   *, *::before { animation: none !important; transition: none !important; }
   .reveal .grid > article, .timeline li { opacity: 1; }
 }
+img.avatar { object-fit: cover; object-position: top; }
